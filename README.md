@@ -33,6 +33,9 @@
   <a href="https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/">
     <img src="https://img.shields.io/badge/▶_PLAY_ONLINE-00C853?style=for-the-badge" alt="Play online">
   </a>
+  <a href="http://127.0.0.1:5500/" target="_blank">
+  <img src="https://img.shields.io/badge/▶_PLAY_ONLINE-00C853?style=for-the-badge" alt="Play online">
+</a>
   <a href="https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour">
     <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code">
   </a>
