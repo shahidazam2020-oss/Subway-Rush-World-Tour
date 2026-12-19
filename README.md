@@ -154,7 +154,7 @@ locally without a package installation or build step.
 | 📄 License | MIT for game code |
 
 <p align="center">
-  <a href="https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/">
+  <a href="http://127.0.0.1:5500/" target="_blank">
     <img src="https://img.shields.io/badge/🎮_Launch_the_Game-00C853?style=for-the-badge" alt="Launch the game">
   </a>
 </p>
