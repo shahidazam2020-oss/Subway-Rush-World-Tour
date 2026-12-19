@@ -2,19 +2,32 @@
 
 # 🚇 Subway Rush: World Tour
 
-### A 3D Endless Runner Across Seven Cities
-
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
-[![Three.js](https://img.shields.io/badge/Three.js-3D_Rendering-black?style=for-the-badge&logo=threedotjs)](https://threejs.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-Game_Interface-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-Responsive_UI-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![License](https://img.shields.io/github/license/shahidazam2020-oss/Subway-Rush-World-Tour?style=for-the-badge)](LICENSE)
+### 🎮 3D Endless Runner | 🌍 Seven Cities | 🏆 Unlockable Runners
 
 **Run the rails. Collect coins. Unlock cities. Beat your best score.**
 
-[![Gameplay Preview](docs/images/gameplay.png)](docs/images/gameplay.png)
+A browser-based 3D endless runner built with JavaScript and Three.js. Race through seven city-inspired environments, dodge trains, jump barriers, and ride ramps onto train roofs.
 
-[🎮 Play Online](https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/) · [🌍 World Tour](#-world-tour) · [🕹️ Controls](#️-how-to-play) · [⚙️ Run Locally](#️-run-locally)
+[![Play Online](https://img.shields.io/badge/▶_Play_Online-Subway_Rush-00C853?style=for-the-badge)](https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour)
+
+<br>
+
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
+[![Three.js](https://img.shields.io/badge/Three.js-3D_Rendering-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
+[![HTML5](https://img.shields.io/badge/HTML5-Game_Interface-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-Responsive_Design-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+<br>
+
+[![GitHub Stars](https://img.shields.io/github/stars/shahidazam2020-oss/Subway-Rush-World-Tour?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/shahidazam2020-oss/Subway-Rush-World-Tour?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour/forks)
+[![GitHub Issues](https://img.shields.io/github/issues/shahidazam2020-oss/Subway-Rush-World-Tour?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour/issues)
+[![MIT License](https://img.shields.io/github/license/shahidazam2020-oss/Subway-Rush-World-Tour?style=for-the-badge)](https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour/blob/master/LICENSE)
+
+<br>
+
+[🎮 Play Online](https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/) • [🌍 World Tour](#-world-tour) • [🕹️ Controls](#️-how-to-play) • [⚙️ Run Locally](#️-installation-and-local-setup) • [👨‍💻 Developer](#-about-the-developer)
 
 </div>
 
@@ -25,102 +38,60 @@
 | Game detail | Specification |
 |---|---|
 | 🎮 Genre | 3D endless runner |
-| 🌍 Destinations | 7 unlockable city environments |
-| 🏃 Runners | 3 characters |
-| 🛤️ Tracks | 3 playable lanes |
+| 🌍 Destinations | 7 city environments |
+| 🏃 Playable runners | 3 |
+| 🛤️ Running lanes | 3 |
 | ⚡ Power-ups | 3 |
 | 🎨 Graphics | Procedural low-poly 3D |
 | 🔊 Audio | City-specific music and synthesized sound effects |
-| 📱 Input | Keyboard and touch gestures |
-| 💾 Progress | Saved locally in the browser |
+| 🕹️ Controls | Keyboard and touch gestures |
+| 💾 Saved progress | Best score, coin balance, selected runner, sound setting |
+| 📱 Devices | Desktop, tablet, Android and iPhone |
 | 🛠️ Build | No build step or package installation required |
-| 📄 License | MIT for game code; see third-party notices |
+| 📄 License | MIT for game code; Three.js has its own MIT notice |
+
+---
 
 ## 📑 Table of Contents
 
-- [About the Game](#-about-the-game)
-- [World Tour](#-world-tour)
-- [Gameplay Features](#-gameplay-features)
-- [Power-ups](#-power-ups)
-- [How to Play](#️-how-to-play)
-- [Progress and Unlocks](#-progress-and-unlocks)
-- [In-Game Screenshots](#-in-game-screenshots)
-- [Run Locally](#️-run-locally)
-- [Project Structure](#-project-structure)
-- [Customize the Game](#-customize-the-game)
-- [Deploy to GitHub Pages](#-deploy-to-github-pages)
-- [Roadmap](#-development-roadmap)
-- [Contributing](#-contributing)
-- [Developer](#-developer)
-- [License and Credits](#-license-and-credits)
+- [🎮 About the Game](#-about-the-game)
+- [✨ Gameplay Features](#-gameplay-features)
+- [🌍 World Tour](#-world-tour)
+- [🏙️ City Environments](#️-city-environments)
+- [🏃 Runners and Progression](#-runners-and-progression)
+- [⚡ Power-ups](#-power-ups)
+- [🕹️ How to Play](#️-how-to-play)
+- [🚧 Obstacles and Trains](#-obstacles-and-trains)
+- [🏆 Scoring and Saved Progress](#-scoring-and-saved-progress)
+- [🖼️ In-Game Screens](#️-in-game-screens)
+- [🔊 Audio and Visual Design](#-audio-and-visual-design)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [📂 Repository Structure](#-repository-structure)
+- [⚙️ Installation and Local Setup](#️-installation-and-local-setup)
+- [🔧 Customize the Game](#-customize-the-game)
+- [🚀 Deploy to GitHub Pages](#-deploy-to-github-pages)
+- [🌐 Browser and Device Support](#-browser-and-device-support)
+- [⚠️ Troubleshooting](#️-troubleshooting)
+- [🗺️ Development Roadmap](#️-development-roadmap)
+- [🤝 Contributing](#-contributing)
+- [📄 License and Credits](#-license-and-credits)
+- [👨‍💻 About the Developer](#-about-the-developer)
+- [📬 Connect With Me](#-connect-with-me)
+- [⭐ Support the Project](#-support-the-project)
 
 ---
 
 ## 🎮 About the Game
 
-**Subway Rush: World Tour** is a browser-based 3D endless runner built with JavaScript and Three.js. Switch lanes, jump over barriers, roll under signs, and use ramps to reach train roofs.
+**Subway Rush: World Tour** is an original browser-based 3D endless runner. The run begins in Islamabad. As your best score rises, you unlock six more destinations, from London to Tokyo.
 
-Start in Islamabad and unlock six more cities as your best score increases. Each destination has its own landmarks, skyline, lighting, street decorations, weather effects, train colors, and music.
+Switch between three lanes, jump over barriers, roll under signs, and use ramps to reach the roofs of moving trains. Collect coins to unlock runners and pick up power-ups to change how you play.
 
-The game runs without a build step. Three.js is included in the repository for offline use through a local web server.
+Each city has its own landmarks, skyline, street decorations, train colors, weather effects, lighting, and music. The game generates its scenery and sound in code, so it does not need external art or audio assets.
 
----
+### 💡 Project Vision
 
-## 🌍 World Tour
-
-Islamabad is available from the start. Your **best score** unlocks the remaining destinations.
-
-| Destination | Country | Unlock score | In-game landmarks |
-|---|---|---:|---|
-| 🇵🇰 Islamabad | Pakistan | Start | Faisal Mosque, Margalla Hills |
-| 🇬🇧 London | United Kingdom | 400 | Big Ben, London Eye, Tower Bridge |
-| 🇹🇷 Ankara | Türkiye | 900 | Anıtkabir, Atakule |
-| 🇸🇦 Riyadh | Saudi Arabia | 1,500 | Kingdom Centre, desert dunes |
-| 🇦🇪 Dubai | United Arab Emirates | 2,300 | Burj Khalifa, skyline |
-| 🇫🇷 Paris | France | 3,300 | Eiffel Tower, Parisian streets |
-| 🇯🇵 Tokyo | Japan | 4,500 | Tokyo Tower, neon cityscape |
-
-### 🇵🇰 Islamabad — Starting City
-
-[![Islamabad gameplay](docs/images/islamabad.png)](docs/images/islamabad.png)
-
-Faisal Mosque and the Margalla Hills frame the opening run, with green-and-white trains and tree-lined tracks.
-
-### 🇬🇧 London — 400 Points
-
-[![London gameplay](docs/images/london.png)](docs/images/london.png)
-
-Run past London landmarks, double-decker buses, and rain-soaked streets.
-
-### 🇹🇷 Ankara — 900 Points
-
-[![Ankara gameplay](docs/images/ankara.png)](docs/images/ankara.png)
-
-Explore a warm-toned cityscape inspired by Anıtkabir and Atakule.
-
-### 🇸🇦 Riyadh — 1,500 Points
-
-[![Riyadh gameplay](docs/images/riyadh.png)](docs/images/riyadh.png)
-
-Race through a desert setting with dunes, palms, drifting dust, and a Kingdom Centre–inspired skyline.
-
-### 🇦🇪 Dubai — 2,300 Points
-
-[![Dubai gameplay](docs/images/dubai.png)](docs/images/dubai.png)
-
-The Dubai skyline features a Burj Khalifa–inspired tower and glass high-rises.
-
-### 🇫🇷 Paris — 3,300 Points
-
-[![Paris gameplay](docs/images/paris.png)](docs/images/paris.png)
-
-The Eiffel Tower overlooks streets lined with low-rise, Haussmann-style buildings.
-
-### 🇯🇵 Tokyo — 4,500 Points
-
-[![Tokyo gameplay](docs/images/tokyo.png)](docs/images/tokyo.png)
-
-Finish the tour in a neon-lit night scene with Tokyo Tower and colorful signs.
+Build a lightweight, accessible browser game that combines endless-runner mechanics with a seven-city world tour, without requiring a build process or game engine installation.
 
 ---
 
@@ -130,14 +101,109 @@ Finish the tour in a neon-lit night scene with Tokyo Tower and colorful signs.
 |---|---|
 | 🏃 Endless running | Keep running as the game gradually increases speed. |
 | 🛤️ Three-lane movement | Switch lanes to avoid obstacles and collect coins. |
-| 🚆 Moving trains | Dodge trains or use ramps to reach their roofs. |
-| 🦘 Jump and roll | Jump over red-and-white barriers and roll under yellow-and-black signs. |
-| 🪙 Coin collection | Spend collected coins to unlock runners. |
-| 🌆 City environments | Explore seven destinations with distinct scenery and soundtracks. |
-| 🎵 Audio | Toggle sound in settings. |
-| 📱 Responsive controls | Play with a keyboard or swipe gestures in portrait or landscape. |
-| ⏸️ Pause and resume | Pause manually or let the game pause when the tab is hidden. |
-| 🏆 Saved progress | Retain your best score, coin balance, selected runner, and sound setting in the browser. |
+| 🚆 Moving trains | Change lanes or use a ramp to reach a train roof. |
+| 🦘 Jump | Clear red-and-white barriers. |
+| 🛡️ Roll | Pass underneath yellow-and-black signs. |
+| ⬇️ Fast-drop | Drop faster while airborne. |
+| 🪙 Coin collection | Save coins to unlock additional runners. |
+| 🌍 World tour | Unlock seven city environments through your best score. |
+| ⚡ Power-ups | Use Magnet, Super Sneakers, and Score ×2. |
+| 🎵 Audio settings | Toggle city music and sound effects. |
+| ⏸️ Pause and resume | Pause manually or automatically when the browser tab is hidden. |
+| 🖥️ Fullscreen | Expand the game to fullscreen. |
+| 📱 Touch controls | Play with swipe gestures in portrait or landscape. |
+| 💾 Local saves | Retain your best score, wallet, runner selection, and sound setting. |
+| 👤 About screen | View the developer’s profile and links. |
+
+---
+
+## 🌍 World Tour
+
+**Cities unlock through your best score. Runners unlock through collected coins.** Islamabad is available from the start.
+
+| Destination | Country | Unlock score | Landmarks and scenery |
+|---|---|---:|---|
+| 🇵🇰 Islamabad | Pakistan | Start | Faisal Mosque, Margalla Hills |
+| 🇬🇧 London | United Kingdom | 400 | Big Ben, London Eye, Tower Bridge |
+| 🇹🇷 Ankara | Türkiye | 900 | Anıtkabir, Atakule |
+| 🇸🇦 Riyadh | Saudi Arabia | 1,500 | Kingdom Centre–inspired skyline, desert dunes |
+| 🇦🇪 Dubai | United Arab Emirates | 2,300 | Burj Khalifa–inspired tower, glass high-rises |
+| 🇫🇷 Paris | France | 3,300 | Eiffel Tower, Haussmann-style streets |
+| 🇯🇵 Tokyo | Japan | 4,500 | Tokyo Tower, neon signs, night skyline |
+
+### 🏁 Unlock Progression
+
+```text
+Islamabad  ── Start
+    │
+    ├──  400  → London
+    ├──  900  → Ankara
+    ├── 1500  → Riyadh
+    ├── 2300  → Dubai
+    ├── 3300  → Paris
+    └── 4500  → Tokyo
+```
+
+---
+
+## 🏙️ City Environments
+
+### 🇵🇰 Islamabad — Pakistan
+
+**Status:** Available from the start
+
+Begin the tour with Faisal Mosque and the Margalla Hills framing the tracks. Green-and-white trains and tree-lined streets give the opening run its distinct look.
+
+### 🇬🇧 London — United Kingdom
+
+**Unlock score:** 400
+
+Run past Big Ben, the London Eye, Tower Bridge, and double-decker buses in a rain-soaked cityscape.
+
+### 🇹🇷 Ankara — Türkiye
+
+**Unlock score:** 900
+
+Explore a warm-toned environment inspired by Anıtkabir and Atakule.
+
+### 🇸🇦 Riyadh — Saudi Arabia
+
+**Unlock score:** 1,500
+
+Race through a desert setting with dunes, palms, drifting dust, and a Kingdom Centre–inspired skyline.
+
+### 🇦🇪 Dubai — United Arab Emirates
+
+**Unlock score:** 2,300
+
+Run beneath a Burj Khalifa–inspired tower surrounded by glass high-rises.
+
+### 🇫🇷 Paris — France
+
+**Unlock score:** 3,300
+
+Follow streets lined with low-rise, Haussmann-style buildings beneath the Eiffel Tower.
+
+### 🇯🇵 Tokyo — Japan
+
+**Unlock score:** 4,500
+
+Complete the tour in a neon-lit night scene featuring Tokyo Tower, colorful signs, and drifting petals.
+
+---
+
+## 🏃 Runners and Progression
+
+The game includes **three playable runners**. Collect coins during a run and spend them to unlock additional characters.
+
+| Progression system | How it works |
+|---|---|
+| 🪙 Runner unlocks | Spend coins collected during gameplay. |
+| 🌍 City unlocks | Reach each destination’s best-score threshold. |
+| 👤 Runner selection | Choose an unlocked runner from the selection screen. |
+| 💾 Persistence | The selected runner and coin wallet are saved in the browser. |
+
+---
 
 ## ⚡ Power-ups
 
@@ -151,33 +217,82 @@ Finish the tour in a neon-lit night scene with Tokyo Tower and colorful signs.
 
 ## 🕹️ How to Play
 
+### Keyboard and Touch Controls
+
 | Action | Keyboard | Touch |
 |---|---|---|
-| Move left or right | ← / → or A / D | Swipe left or right |
-| Jump | ↑, W, or Space | Swipe up |
-| Roll or fast-drop | ↓ or S | Swipe down |
-| Pause | Esc or P | Tap the pause button |
+| Move left | `←` or `A` | Swipe left |
+| Move right | `→` or `D` | Swipe right |
+| Jump | `↑`, `W` or `Space` | Swipe up |
+| Roll / fast-drop | `↓` or `S` | Swipe down |
+| Pause | `Esc` or `P` | Tap the pause button |
 
-### Avoiding obstacles
+### 🎯 Gameplay Tips
 
-- **Red-and-white barrier:** Jump over it.
-- **Yellow-and-black sign:** Roll underneath it.
-- **Train:** Change lanes or use a gray ramp to reach the roof.
-- **Train sides:** Two bumps within a few seconds end the run.
-
-## 🏆 Progress and Unlocks
-
-Coins unlock runners. Your best score unlocks cities. Progress is stored in the current browser, so it may not carry over to another device or browser.
+- Switch lanes early when a train blocks your path.
+- Jump over red-and-white barriers.
+- Roll under yellow-and-black signs.
+- Use gray ramps to reach train roofs.
+- Collect coins along the way to unlock runners.
+- Watch for power-ups as the running speed increases.
+- Avoid bumping the side of a train twice within a few seconds; the second bump ends the run.
 
 ---
 
-## 🖼️ In-Game Screenshots
+## 🚧 Obstacles and Trains
 
-| Main menu | Runner selection |
+| Obstacle | Recommended action |
 |---|---|
-| [![Main menu](docs/images/main-menu.png)](docs/images/main-menu.png) | [![Runner selection](docs/images/runner-select.png)](docs/images/runner-select.png) |
-| **Gameplay HUD** | **Game-over statistics** |
-| [![Gameplay HUD](docs/images/gameplay.png)](docs/images/gameplay.png) | [![Game-over statistics](docs/images/game-over.png)](docs/images/game-over.png) |
+| 🟥 Red-and-white barrier | Jump over it. |
+| 🟨 Yellow-and-black sign | Roll underneath it. |
+| 🚆 Moving train | Change lanes or take a ramp onto the roof. |
+| 🩶 Gray ramp | Ride it to reach a train roof. |
+| 🚉 Train side | Move away after a bump; two bumps within a few seconds end the run. |
+
+---
+
+## 🏆 Scoring and Saved Progress
+
+The game stores progress in the current browser using `localStorage`.
+
+| Saved item | Purpose |
+|---|---|
+| 🏆 Best score | Tracks your personal best and unlocks cities. |
+| 🪙 Coin wallet | Stores coins available for runner unlocks. |
+| 🏃 Selected runner | Remembers your character choice. |
+| 🔊 Sound setting | Remembers whether audio is enabled. |
+
+Progress is local to the browser. It may not carry over to another browser or device, and clearing site data can erase it.
+
+---
+
+## 🖼️ In-Game Screens
+
+| Screen | What you can do |
+|---|---|
+| 🎮 Main menu | Start a run or open the game’s other screens. |
+| 🏃 Runner selection | Choose or unlock a runner. |
+| 🌍 World tour | View destinations and their unlock requirements. |
+| ⚙️ Settings | Toggle sound. |
+| ⏸️ Pause screen | Resume or restart a run. |
+| 🏆 Game over | Review run statistics and restart. |
+| 👨‍💻 About | View the developer’s profile and links. |
+
+### 📸 Screenshot Gallery
+
+The game’s screenshot gallery is planned. You can explore the environments by launching the game and unlocking each city.
+
+[![Play the Game](https://img.shields.io/badge/🎮_Play_the_Game-00C853?style=for-the-badge)](https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/)
+
+---
+
+## 🔊 Audio and Visual Design
+
+- **Procedural 3D scenery:** City landmarks, buildings, tracks, trains, and street decorations are generated in code.
+- **City-specific atmosphere:** Lighting, color palettes, weather effects, and train liveries change by destination.
+- **Synthesized audio:** The Web Audio API generates music and sound effects.
+- **Responsive interface:** The layout supports desktop and mobile screens in portrait and landscape.
+- **Original artwork:** The game uses code-generated art rather than third-party asset packs.
 
 ---
 
@@ -185,62 +300,106 @@ Coins unlock runners. Your best score unlocks cities. Progress is stored in the 
 
 | Technology | Role |
 |---|---|
-| HTML5 | Game screens, HUD, and import map |
+| HTML5 | Game screens, heads-up display (HUD), and import map |
 | CSS3 | Interface styling and responsive layouts |
-| JavaScript ES modules | Game logic, input, physics, spawning, and saves |
+| JavaScript ES modules | Game logic, physics, spawning, input, and saves |
 | Three.js | 3D scenes, lighting, materials, and rendering |
 | Web Audio API | Synthesized music and sound effects |
 | localStorage | Browser-based progress and settings |
+| WebGL | Browser-based 3D graphics |
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-3D_Graphics-990000?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Deployment-181717?style=flat-square&logo=github)
+
+</div>
 
 ---
 
-## ⚙️ Run Locally
-
-You need a modern browser with WebGL support and a local HTTP server. Opening `index.html` directly from the file system will not work because the game uses ES modules.
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour.git
-cd Subway-Rush-World-Tour
-```
-
-### 2. Start a local server
-
-```bash
-python -m http.server 8000
-```
-
-On systems where Python 3 is available as `python3`, use `python3` instead.
-
-### 3. Open the game
-
-Visit `http://localhost:8000` in your browser.
-
----
-
-## 📂 Project Structure
+## 📂 Repository Structure
 
 ```text
 Subway-Rush-World-Tour/
-├── index.html              # Game screens, HUD, and import map
+│
+├── index.html              # Game screens, HUD and import map
+│
 ├── css/
-│   └── style.css           # Interface and responsive styling
+│   └── style.css           # Interface styling and responsive layouts
+│
 ├── src/
-│   └── main.js             # World, physics, input, spawning, audio, and saves
-├── assets/                 # Optional custom player model
+│   └── main.js             # World, physics, input, spawning,
+│                           # power-ups, audio, UI and saves
+│
+├── assets/                 # Optional custom runner model
+│
 ├── vendor/
-│   └── three/              # Bundled Three.js library
+│   └── three/              # Bundled Three.js library and license
+│
 ├── .nojekyll               # GitHub Pages configuration
-├── LICENSE                 # Game code license
+├── LICENSE                 # MIT license for game code
 └── README.md               # Project documentation
 ```
 
 ---
 
+## ⚙️ Installation and Local Setup
+
+### Prerequisites
+
+- A modern browser with WebGL support.
+- Python 3, or Node.js if you prefer to use `npx serve`.
+- Git, if you want to clone the repository.
+
+Three.js is included in the repository. No package installation or build step is required when using Python’s local server.
+
+### Step 1 — Clone the Repository
+
+```bash
+git clone https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour.git
+```
+
+### Step 2 — Open the Project Directory
+
+```bash
+cd Subway-Rush-World-Tour
+```
+
+### Step 3 — Start a Local Server
+
+```bash
+python -m http.server 8000
+```
+
+On systems where Python 3 uses the `python3` command:
+
+```bash
+python3 -m http.server 8000
+```
+
+Alternatively, with Node.js:
+
+```bash
+npx serve .
+```
+
+### Step 4 — Open the Game
+
+For the Python server, open [http://localhost:8000](http://localhost:8000).
+
+If you use `npx serve .`, open the local address shown in your terminal.
+
+> **Important:** Do not open `index.html` by double-clicking it. The game uses JavaScript ES modules and needs an HTTP server.
+
+---
+
 ## 🔧 Customize the Game
 
-Edit `src/main.js` to adjust the game.
+The main configuration is in `src/main.js`.
 
 | Configuration | Purpose |
 |---|---|
@@ -249,71 +408,178 @@ Edit `src/main.js` to adjust the game.
 | `PU` | Power-up definitions |
 | `CITIES` | City settings, landmarks, music, and unlock scores |
 
-### Use a custom 3D runner
+### 🧍 Use a Custom 3D Runner
 
-1. Export a rigged GLB model with animation clips containing `run` or `walk`, `jump`, and `roll` in their names.
+1. Export a rigged GLB model with animation clips whose names contain `run` or `walk`, `jump`, and `roll`.
 2. Save the model as `assets/player.glb`.
 3. Set `playerModel: 'assets/player.glb'` in `CONFIG`.
-4. Adjust the model height and rotation if needed.
+4. Adjust the model’s height and rotation if needed.
 
 ---
 
 ## 🚀 Deploy to GitHub Pages
 
-1. Open the repository’s **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Select the `master` branch and `/ (root)` folder.
-4. Save and wait for the deployment to finish.
+1. Push the project to your GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose the `master` branch and `/ (root)` folder.
+5. Select **Save** and wait for deployment to finish.
 
-The game’s expected address is:
+The repository already includes `.nojekyll`.
 
-`https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/`
+**Expected game address after deployment:**
+
+```text
+https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/
+```
+
+---
+
+## 🌐 Browser and Device Support
+
+The game is designed for desktop, tablet, Android, and iPhone browsers with WebGL support.
+
+| Device | Input | Orientation |
+|---|---|---|
+| 🖥️ Desktop / laptop | Keyboard | Landscape |
+| 📱 Android phone | Swipe gestures | Portrait and landscape |
+| 📱 iPhone | Swipe gestures | Portrait and landscape |
+| 📲 Tablet | Touch gestures | Portrait and landscape |
+
+For the best experience, enable WebGL and use a current browser. If audio is silent, interact with the game and check its sound setting.
+
+---
+
+## ⚠️ Troubleshooting
+
+| Issue | What to check |
+|---|---|
+| The game does not start when opening `index.html`. | Start a local HTTP server instead of opening the file directly. |
+| The screen is blank. | Check that WebGL is enabled and that `vendor/three/` is present. Open the browser console for errors. |
+| The local server cannot use port 8000. | Start it on another port, such as `python -m http.server 8001`, and open that address. |
+| A city remains locked. | Reach its unlock threshold in the best score. |
+| A runner remains locked. | Collect enough coins to unlock the runner. |
+| Progress is missing. | Check that you are using the same browser and site address. Clearing site data removes local saves. |
+| A custom runner does not appear. | Check the model path, `playerModel` setting, and animation clip names. |
 
 ---
 
 ## 🗺️ Development Roadmap
 
-- [ ] Add a screenshot gallery for every city.
-- [ ] Add a local high-score history.
+### Phase 1 — Documentation and Screenshots
+
+- [ ] Add a screenshot gallery for all seven cities.
+- [ ] Capture the main menu, runner selection, gameplay HUD, and game-over screen.
+- [ ] Document desktop and mobile performance.
+
+### Phase 2 — Gameplay Expansion
+
+- [ ] Add local high-score history.
 - [ ] Expand runner customization.
 - [ ] Introduce additional obstacle patterns.
-- [ ] Add accessibility settings for motion and audio.
-- [ ] Add automated tests for scoring and unlock thresholds.
-- [ ] Document performance on desktop and mobile devices.
+
+### Phase 3 — Accessibility
+
+- [ ] Add motion-reduction settings.
+- [ ] Expand audio accessibility options.
+
+### Phase 4 — Testing and Maintenance
+
+- [ ] Add automated tests for scoring.
+- [ ] Test city unlock thresholds.
+- [ ] Verify keyboard and touch controls across devices.
 
 ---
 
 ## 🤝 Contributing
 
-Suggestions and pull requests are welcome.
+Suggestions, bug reports, and pull requests are welcome.
 
-1. Fork the repository and create a feature branch.
-2. Make your changes and test them in a browser.
-3. Check keyboard and touch controls if your change affects gameplay.
-4. Submit a pull request describing what changed and how you tested it.
+### How to Contribute
 
-## 📄 License and Credits
-
-The game code is available under the [MIT License](LICENSE). The bundled [Three.js license](vendor/three/LICENSE) applies to the vendored library.
-
-The game’s artwork, landmarks, music, and sound effects are generated in code. This is an independent game and is not affiliated with a commercial endless-runner franchise.
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement and test your changes in a browser.
+4. Check keyboard and touch controls if your changes affect gameplay.
+5. Update the documentation and submit a pull request describing what changed and how you tested it.
 
 ---
 
-## 👨‍💻 Developer
+## 📄 License and Credits
+
+- **Game code:** [MIT License](https://github.com/shahidazam2020-oss/Subway-Rush-World-Tour/blob/master/LICENSE).
+- **Three.js:** MIT license; see the notice in `vendor/three/`.
+- **Artwork and audio:** Landmarks, scenery, music, and sound effects are generated in code.
+- **Original project:** This game is not affiliated with any commercial endless-runner franchise.
+
+---
+
+## 👨‍💻 About the Developer
 
 <div align="center">
 
 ### Shahid Azam
 
-**MS Computer Science · Artificial Intelligence**
+**MS Computer Science | Artificial Intelligence Specialization**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
+Institute of Management Sciences, Peshawar, Pakistan
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Shahid-Azam-5)
+[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-6825-8863)
 
-If you enjoy the game, consider giving the repository a ⭐.
+</div>
 
-[⬆ Back to top](#-subway-rush-world-tour)
+My interests include artificial intelligence, machine learning, deep learning, natural language processing, computer vision, and software development.
+
+### Areas of Interest
+
+- 🧠 Artificial Intelligence
+- 🤖 Machine Learning and Deep Learning
+- 🗣️ Natural Language Processing
+- 👁️ Computer Vision
+- 🎮 Game Development
+- 🌐 Web Development
+- 🐍 Python and JavaScript
+- 📚 Academic Research
+
+---
+
+## 📬 Connect With Me
+
+| Platform | Profile |
+|---|---|
+| GitHub | [shahidazam2020-oss](https://github.com/shahidazam2020-oss) |
+| LinkedIn | [Shahid Azam](https://www.linkedin.com/in/shahid-azam-mughal-787b58235) |
+| ResearchGate | [Shahid Azam](https://www.researchgate.net/profile/Shahid-Azam-5) |
+| ORCID | [0009-0001-6825-8863](https://orcid.org/0009-0001-6825-8863) |
+
+---
+
+## ⭐ Support the Project
+
+If you enjoy the game:
+
+- ⭐ Star the repository.
+- 🍴 Fork the project.
+- 🐛 Report bugs through GitHub Issues.
+- 💡 Suggest new cities, runners, or gameplay features.
+- 🤝 Contribute improvements.
+- 📢 Share the game with friends and developers.
+
+---
+
+<div align="center">
+
+### 🚇 Subway Rush: World Tour
+
+**Run • Dodge • Collect • Unlock • Explore**
+
+Developed with ❤️ by **Shahid Azam**
+
+[![Play Online](https://img.shields.io/badge/▶_Play_Online-00C853?style=for-the-badge)](https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/)
+
+[⬆ Back to Top](#-subway-rush-world-tour)
 
 </div>
