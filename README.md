@@ -347,7 +347,7 @@ and spend them to unlock additional characters.
 
 ## 🏆 Scoring and Saved Progress
 
-The game uses `localStorage` to save progress in the current browser.
+**The game uses `localStorage` to save progress in the current browser.**
 
 | Saved item | Purpose |
 |---|---|
