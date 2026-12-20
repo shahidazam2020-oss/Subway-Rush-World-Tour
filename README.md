@@ -272,8 +272,8 @@ Kingdom Centre–inspired skyline.**
 
 **Unlock score:** 3,300
 
-Follow streets lined with low-rise, Haussmann-style buildings beneath
-the Eiffel Tower.
+**Follow streets lined with low-rise, Haussmann-style buildings beneath
+the Eiffel Tower.**
 
 ### 🇯🇵 Tokyo — Japan
 
