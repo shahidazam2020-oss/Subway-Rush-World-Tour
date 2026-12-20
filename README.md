@@ -565,7 +565,7 @@ The main configuration is in `src/main.js`.
 
 ## 🌐 Browser and Device Support
 
-The game is designed for browsers with WebGL support.
+**The game is designed for browsers with WebGL support.**
 
 | Device | Input | Orientation |
 |---|---|---|
