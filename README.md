@@ -130,9 +130,9 @@ code, so the core experience does not require external art or audio assets.**
 
 ### 💡 Project Vision
 
-Build a lightweight browser game that combines endless-runner mechanics
+**Build a lightweight browser game that combines endless-runner mechanics
 with a seven-city world tour. Players can launch it online or run it
-locally without a package installation or build step.
+locally without a package installation or build step.**
 
 ---
 
