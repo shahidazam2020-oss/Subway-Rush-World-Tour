@@ -623,7 +623,7 @@ with the game and check its sound setting.
 
 ## 🤝 Contributing
 
-Bug reports, feature suggestions, and pull requests are welcome.
+**Bug reports, feature suggestions, and pull requests are welcome.**
 
 ### How to Contribute
 
