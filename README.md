@@ -238,9 +238,9 @@ flowchart TD
 
 **Status:** Available from the start
 
-Begin the tour with Faisal Mosque and the Margalla Hills framing the
+**Begin the tour with Faisal Mosque and the Margalla Hills framing the
 tracks. Green-and-white trains and tree-lined streets give the opening
-run its distinct look.
+run its distinct look.**
 
 ### 🇬🇧 London — United Kingdom
 
