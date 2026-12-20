@@ -517,7 +517,7 @@ npx serve .
 
 ### Step 4 — Open the Game
 
-For the Python server, open `http://localhost:8000` in your browser.
+**For the Python server, open `http://localhost:8000` in your browser.**
 
 If you use `npx serve .`, open the local address shown in your terminal.
 
