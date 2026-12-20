@@ -253,7 +253,7 @@ in a rain-soaked cityscape.**
 
 **Unlock score:** 900
 
-Explore a warm-toned environment inspired by Anıtkabir and Atakule.
+**Explore a warm-toned environment inspired by Anıtkabir and Atakule.**
 
 ### 🇸🇦 Riyadh — Saudi Arabia
 
