@@ -536,7 +536,7 @@ If you use `npx serve .`, open the local address shown in your terminal.
 4. Choose the `master` branch and `/ (root)` folder.
 5. Select **Save** and wait for deployment to finish.
 
-The repository already includes `.nojekyll`.
+**The repository already includes `.nojekyll`.**
 
 **Live game:** [Play Subway Rush: World Tour](https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/)
 
