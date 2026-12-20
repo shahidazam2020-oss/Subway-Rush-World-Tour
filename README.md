@@ -124,9 +124,9 @@ and use ramps to reach the roofs of moving trains. Coins unlock additional
 runners, while power-ups help players collect coins, jump higher, or
 increase their score.**
 
-Each destination has its own landmarks, skyline, train colors, lighting,
+**Each destination has its own landmarks, skyline, train colors, lighting,
 weather effects, and music. The game generates its scenery and audio in
-code, so the core experience does not require external art or audio assets.
+code, so the core experience does not require external art or audio assets.**
 
 ### 💡 Project Vision
 
