@@ -246,8 +246,8 @@ run its distinct look.**
 
 **Unlock score:** 400
 
-Run past Big Ben, the London Eye, Tower Bridge, and double-decker buses
-in a rain-soaked cityscape.
+**Run past Big Ben, the London Eye, Tower Bridge, and double-decker buses
+in a rain-soaked cityscape.**
 
 ### 🇹🇷 Ankara — Türkiye
 
