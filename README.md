@@ -279,8 +279,8 @@ the Eiffel Tower.**
 
 **Unlock score:** 4,500
 
-Complete the tour in a neon-lit night scene featuring Tokyo Tower,
-colorful signs, and drifting petals.
+**Complete the tour in a neon-lit night scene featuring Tokyo Tower,
+colorful signs, and drifting petals.**
 
 ---
 
