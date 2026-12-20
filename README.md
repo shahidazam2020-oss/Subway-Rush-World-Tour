@@ -259,8 +259,8 @@ in a rain-soaked cityscape.**
 
 **Unlock score:** 1,500
 
-Race through a desert setting with dunes, palms, drifting dust, and a
-Kingdom Centre–inspired skyline.
+**Race through a desert setting with dunes, palms, drifting dust, and a
+Kingdom Centre–inspired skyline.**
 
 ### 🇦🇪 Dubai — United Arab Emirates
 
