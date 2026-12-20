@@ -119,10 +119,10 @@
 players from Islamabad to six more city-inspired environments as their
 best score increases.
 
-Players move across three lanes, jump over barriers, roll under signs,
+**Players move across three lanes, jump over barriers, roll under signs,
 and use ramps to reach the roofs of moving trains. Coins unlock additional
 runners, while power-ups help players collect coins, jump higher, or
-increase their score.
+increase their score.**
 
 Each destination has its own landmarks, skyline, train colors, lighting,
 weather effects, and music. The game generates its scenery and audio in
