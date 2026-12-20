@@ -266,7 +266,7 @@ Kingdom Centre–inspired skyline.
 
 **Unlock score:** 2,300
 
-Run beneath a Burj Khalifa–inspired tower surrounded by glass high-rises.
+**Run beneath a Burj Khalifa–inspired tower surrounded by glass high-rises.**
 
 ### 🇫🇷 Paris — France
 
