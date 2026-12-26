@@ -679,9 +679,9 @@ git push origin feature/your-feature
   Institute of Management Sciences, Peshawar, Pakistan
 </p>
 
-My interests include artificial intelligence, machine learning, deep
+**My interests include artificial intelligence, machine learning, deep
 learning, natural language processing, computer vision, and software
-development.
+development.**
 
 ### 🔬 Areas of Interest
 
