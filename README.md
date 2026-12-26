@@ -375,8 +375,8 @@ and spend them to unlock additional characters.
 
 ### 📸 Screenshot Gallery
 
-A screenshot gallery is planned for all seven cities and the main
-game screens. In the meantime, launch the game to explore the environments.
+**A screenshot gallery is planned for all seven cities and the main
+game screens. In the meantime, launch the game to explore the environments.**
 
 <p align="center">
   <a href="https://shahidazam2020-oss.github.io/Subway-Rush-World-Tour/">
