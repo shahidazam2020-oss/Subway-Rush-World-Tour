@@ -544,7 +544,7 @@ npx serve .
 
 ## 🔧 Customization
 
-The main configuration is in `src/main.js`.
+**The main configuration is in `src/main.js`.**
 
 | Configuration | Purpose |
 |---|---|
