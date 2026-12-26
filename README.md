@@ -724,7 +724,7 @@ development.
 
 ## ⭐ Support the Project
 
-If you enjoy the game:
+**If you enjoy the game:**
 
 - ⭐ Star the repository.
 - 🍴 Fork the project.
