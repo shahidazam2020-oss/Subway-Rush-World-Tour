@@ -519,7 +519,7 @@ npx serve .
 
 **For the Python server, open `http://localhost:8000` in your browser.**
 
-If you use `npx serve .`, open the local address shown in your terminal.
+**If you use `npx serve .`, open the local address shown in your terminal.**
 
 > **Important:** Do not open `index.html` by double-clicking it.
 > The game uses JavaScript ES modules and needs an HTTP server.
